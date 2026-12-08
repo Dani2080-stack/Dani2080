@@ -1,6 +1,6 @@
 [app]
 
-# (str) Title of your application
+# (str) Title of the application
 title = Dani stata
 
 # (str) Package name
